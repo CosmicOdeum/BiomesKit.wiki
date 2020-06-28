@@ -15,4 +15,4 @@ The second step is to add a odextension. Add this just below your workerClass:
       </li>
 </modExtensions>
 ```
-This allows our BiomeDef to
+Your BiomeDef is now accessing BiomesKit. However, it still won't actually spawn. For that, you need to start **adding some tags.**
