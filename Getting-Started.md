@@ -1,0 +1,18 @@
+To use BiomesKit, you must first have a BiomeDef. If you don't know what that is, you are not ready to use BiomesKit. The first step is to set the workerClass  to BiomesKit.UniversalBiomeWorker.
+The beginning of your BiomeDef should look like this:
+```xml
+  <BiomeDef>
+    <defName>YourModName_BiomeName</defName>
+    <label>biomename</label>
+    <description>Biome Description.</description>
+    <workerClass>BiomesKit.UniversalBiomeWorker</workerClass> <!-- This is the important bit here. -->
+```
+The second step is to add a odextension. Add this just below your workerClass:
+
+```xml
+<modExtensions>
+      <li Class="BiomesKit.BiomesKitControls">
+      </li>
+</modExtensions>
+```
+This allows our BiomeDef to
