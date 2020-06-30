@@ -7,7 +7,7 @@ The beginning of your BiomeDef should look like this:
     <description>Biome Description.</description>
     <workerClass>BiomesKit.UniversalBiomeWorker</workerClass> <!-- This is the important bit here. -->
 ```
-The second step is to add a odextension. Add this just below your workerClass:
+The second step is to add a modExtension. Add this just below your workerClass:
 
 ```xml
 <modExtensions>
