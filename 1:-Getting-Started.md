@@ -15,4 +15,4 @@ The second step is to add a modExtension. Add this just below your workerClass:
       </li>
 </modExtensions>
 ```
-Your BiomeDef is now accessing BiomesKit. However, it still won't actually spawn. For that, let's start by **adding some tags.**[1](https://github.com/biomes-team/BiomesKit/wiki/2:-Adding-Your-First-Tag)
+Your BiomeDef is now accessing BiomesKit. However, it still won't actually spawn. For that, let's start by [**Adding Your First Tag.**](https://github.com/biomes-team/BiomesKit/wiki/2:-Adding-Your-First-Tag)
