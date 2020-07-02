@@ -1,7 +1,7 @@
 Here, i'll give a brief overview of tags and how they work for BiomesKit.
 
 Firstly, tags come in a few different types.
-* Boolean(bool): Bool tags accept either True or False as inputs.
+* Boolean(bool): Boolean tags accept either True or False as inputs.
    * Example: `<allowOnLand>True</allowOnLand>` tells BiomesKit to allow the biome on land. Simple enough,
 * Floats: Float tags accept a numeric value. These can accept fractions.
    * Example: `<minTemperature>15.5</minTemperature>` tells BiomesKit to only allow the biome on tile with an average temperature of 15.5 degrees Celsius or above.
@@ -12,6 +12,14 @@ Firstly, tags come in a few different types.
 * Enumeration: Enumeration tags are weird. They accept words, but act like they're numbers! This is how the game knows that mountains are bigger than hills.
    * Example: `<minHilliness>SmallHills</minHilliness>` tells BiomesKit to only allow the biome on tiles with at least small hills. It will also allow the biome on large hills and mountains, even impassable ones! Watch out, spawning biomes on impassable mountains does not automatically mean they'll be passable.
 * List: List tags, as the name implies, are lists. List tags will accept specific kind of inputs, but each list tag is unique. Fun fact: the BiomesKit modExtension is actually one big list tag!
-   * Example: ´´´<spawnOnBiomes>
-   <li>´´´
+   * Example: 
+```xml
+<spawnOnBiomes>
+      <li>
+            <li>TemperateForest</li>
+      </li>
+</spawnOnBiomes>
+``` 
+tells BiomesKit to only spawn the biome on tiles already containing the temperate forest biome.
+
 So that's the type of tags you can expect to see. Next up: **A Full List of BiomesKit Tags**
