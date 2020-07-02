@@ -1,4 +1,4 @@
-To use BiomesKit, you must first have a BiomeDef. If you don't know what that is, you are not ready to use BiomesKit. The first step is to set the workerClass  to BiomesKit.UniversalBiomeWorker.
+To use BiomesKit, you must first have a BiomeDef. If you don't know what that is, [you should start here instead.](https://www.rimworldwiki.com/wiki/Modding) The first step is to set the workerClass  to BiomesKit.UniversalBiomeWorker.
 The beginning of your BiomeDef should look like this:
 ```xml
   <BiomeDef>
