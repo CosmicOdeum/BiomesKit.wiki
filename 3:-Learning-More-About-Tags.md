@@ -22,4 +22,4 @@ Firstly, tags come in a few different types.
 ``` 
 tells BiomesKit to only spawn the biome on tiles already containing the temperate forest biome.
 
-So that's the type of tags you can expect to see. Next up: **A Full List of BiomesKit Tags**
+So that's the type of tags you can expect to see. Next up: [**A Full List of BiomesKit Tags**](https://github.com/biomes-team/BiomesKit/wiki/4:-A-Full-List-of-BiomesKit-Tags)
