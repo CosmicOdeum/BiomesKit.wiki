@@ -14,4 +14,4 @@ Placing it inside your modExtension looks like this:
 ```
 Your biome will now spawn on land tiles. It doesn't have any other restrictions though, so it will likely cover the entire landmass of your world. You can fix that with other tags.
 
-Next up: **Learning More About Tags**
+Next up: [**Learning More About Tags**](https://github.com/biomes-team/BiomesKit/wiki/3:-Learning-More-About-Tags)
