@@ -49,3 +49,10 @@ These are all floats, but interact with each other in a somewhat complicated way
    * This tag prevents the biome from spawning on tiles below the set latitude on the southern hemisphere.
 * **maxouthLatitude**
    * This tag prevents the biome from spawning on tiles above the set latitude on the southern hemisphere.
+### enum Tags:
+* **minHilliness**
+   * This tag prevents the biome from spawning on tiles below the set hilliness.
+* **maxHilliness**
+   * This tag prevents the biome from spawning on tiles above the set hilliness.
+* **spawnHills**
+   * This tag actually alters the hilliness of the tile the biome is spawning on. Values are: Flat, SmallHills, LargeHills, Mountainous and Impassable
