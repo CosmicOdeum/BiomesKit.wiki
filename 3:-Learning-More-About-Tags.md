@@ -12,6 +12,6 @@ Firstly, tags come in a few different types.
 * Enumeration: Enumeration tags are weird. They accept words, but act like they're numbers! This is how the game knows that mountains are bigger than hills.
    * Example: `<minHilliness>SmallHills</minHilliness>` tells BiomesKit to only allow the biome on tiles with at least small hills. It will also allow the biome on large hills and mountains, even impassable ones! Watch out, spawning biomes on impassable mountains does not automatically mean they'll be passable.
 * List: List tags, as the name implies, are lists. List tags will accept specific kind of inputs, but each list tag is unique. Fun fact: the BiomesKit modExtension is actually one big list tag!
-   * Example: `<spawnOnBiomes>`
-
+   * Example: ´´´<spawnOnBiomes>
+   <li>´´´
 So that's the type of tags you can expect to see. Next up: **A Full List of BiomesKit Tags**
