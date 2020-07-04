@@ -24,6 +24,8 @@ Now that you know how to add tags and understand the different types of tags, it
    * This tag determines if your biome will use perlin noise for spawning. Setting this to True results in a pseudorandom distribution over eligible tiles, resulting in holes in the biome's distribution, even if you have frequency set to 100.
 * **useAlternativePerlinSeedPreset**
    * This tag determines what seed preset your perlin noise will use. Only relevant if usePerlin is set to True. If Set to False, the perlin uses the world seed. If set to True, the perlin uses the TileID for the seed. The alternative seed provides a more even distribution with less clumping.
+* **randomizeHilliness**
+   * This tag creates random hills on the biome's tile.
 ### float Tags
 * **minTemperature**
    * This tag prevents the biome from spawning on tiles below the set average temperature.
